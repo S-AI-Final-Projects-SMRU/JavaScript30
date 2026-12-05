@@ -1,0 +1,346 @@
+{
+  "timestamp": "2026-12-05T11:21:54.368Z",
+  "versions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "testInputs": {
+    "targetFile": "07 - Array Cardio Day 2/index-START.html",
+    "baseUrl": "http://127.0.0.1:53319",
+    "targetUrl": "http://127.0.0.1:53319/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+    "viewports": [
+      {
+        "width": 360,
+        "height": 800
+      },
+      {
+        "width": 1280,
+        "height": 800
+      }
+    ]
+  },
+  "serverPreflight": {
+    "url": "http://127.0.0.1:53319/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bodyBytes": 1179
+  },
+  "results": [
+    {
+      "testInput": {
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "url": "http://127.0.0.1:53319/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+        "waitUntil": "load",
+        "freshBrowserContext": true
+      },
+      "expected": "Not predetermined (baseline observation only; no expected defect assumed)",
+      "observed": {
+        "title": "Array Cardio 💪💪",
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "horizontalOverflow": false,
+        "anyVisibleElementExtendsBeyondViewportHorizontally": false,
+        "anyVisibleElementClippedByOwnContainer": false,
+        "anyVisibleElementScrollableInOwnContainer": false,
+        "clippedElements": [],
+        "scrollableElements": [],
+        "bodyRect": {
+          "x": 8,
+          "y": 16,
+          "width": 344,
+          "height": 26,
+          "top": 16,
+          "right": 352,
+          "bottom": 42,
+          "left": 8
+        },
+        "mainContentRect": {
+          "x": 8,
+          "y": 16,
+          "width": 344,
+          "height": 26,
+          "top": 16,
+          "right": 352,
+          "bottom": 42,
+          "left": 8
+        },
+        "styles": {
+          "html": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "0px",
+            "width": "360px"
+          },
+          "body": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "8px",
+            "width": "344px"
+          },
+          "p": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "16px 0px",
+            "width": "344px"
+          },
+          "em": {
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "0px",
+            "width": "auto"
+          }
+        },
+        "visibleTextOrder": "Psst: have a look at the JavaScript Console 💁",
+        "domContentOrder": [
+          {
+            "order": 1,
+            "tag": "p",
+            "isVisible": true,
+            "text": "Psst: have a look at the JavaScript Console 💁"
+          },
+          {
+            "order": 2,
+            "tag": "em",
+            "isVisible": true,
+            "text": "Psst: have a look at the JavaScript Console"
+          },
+          {
+            "order": 3,
+            "tag": "script",
+            "isVisible": false,
+            "text": "// ## Array Cardio Day 2\n\n    const people = [\n      { name: 'Wes', year: 1988 },\n      { name: 'Kait', year: 1986 },\n      { name: 'Irv', year: 1970 },\n      { name: 'Lux', year: 2015 }\n    ];\n\n    const comments = [\n      { text: 'Love this!', id: 523423 },\n      { text: 'Super good', id: 823423 },\n      { text: 'You are the best', id: 2039842 },\n      { text: 'Ramen is my fav food ever', id: 123523 },\n      { text: 'Nice Nice Nice!', id: 542328 }\n    ];\n\n    // Some and Every Checks\n    // Array.prototype.some() // is at least one person 19 or older?\n    // Array.prototype.every() // is everyone 19 or older?\n\n    // Array.prototype.find()\n    // Find is like filter, but instead returns just the one you are looking for\n    // find the comment with the ID of 823423\n\n    // Array.prototype.findIndex()\n    // Find the comment with this ID\n    // delete the comment with the ID of 823423"
+          }
+        ],
+        "visibleElements": [
+          {
+            "tag": "p",
+            "text": "Psst: have a look at the JavaScript Console 💁",
+            "rect": {
+              "x": 8,
+              "y": 16,
+              "width": 344,
+              "height": 26,
+              "top": 16,
+              "right": 352,
+              "bottom": 42,
+              "left": 8
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          },
+          {
+            "tag": "em",
+            "text": "Psst: have a look at the JavaScript Console",
+            "rect": {
+              "x": 8,
+              "y": 22,
+              "width": 278.609375,
+              "height": 18,
+              "top": 22,
+              "right": 286.609375,
+              "bottom": 40,
+              "left": 8
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          }
+        ],
+        "interactiveControlCount": 0,
+        "interactiveControls": [],
+        "screenshotPath": "/Users/anshuyadav/JavaScript30-R57-T002/work/R57-T002/baseline/baseline-360x800.png",
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    },
+    {
+      "testInput": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "url": "http://127.0.0.1:53319/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+        "waitUntil": "load",
+        "freshBrowserContext": true
+      },
+      "expected": "Not predetermined (baseline observation only; no expected defect assumed)",
+      "observed": {
+        "title": "Array Cardio 💪💪",
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "horizontalOverflow": false,
+        "anyVisibleElementExtendsBeyondViewportHorizontally": false,
+        "anyVisibleElementClippedByOwnContainer": false,
+        "anyVisibleElementScrollableInOwnContainer": false,
+        "clippedElements": [],
+        "scrollableElements": [],
+        "bodyRect": {
+          "x": 8,
+          "y": 16,
+          "width": 1264,
+          "height": 26,
+          "top": 16,
+          "right": 1272,
+          "bottom": 42,
+          "left": 8
+        },
+        "mainContentRect": {
+          "x": 8,
+          "y": 16,
+          "width": 1264,
+          "height": 26,
+          "top": 16,
+          "right": 1272,
+          "bottom": 42,
+          "left": 8
+        },
+        "styles": {
+          "html": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "0px",
+            "width": "1280px"
+          },
+          "body": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "8px",
+            "width": "1264px"
+          },
+          "p": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "16px 0px",
+            "width": "1264px"
+          },
+          "em": {
+            "display": "inline",
+            "visibility": "visible",
+            "opacity": "1",
+            "overflow": "visible",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "fontSize": "16px",
+            "margin": "0px",
+            "width": "auto"
+          }
+        },
+        "visibleTextOrder": "Psst: have a look at the JavaScript Console 💁",
+        "domContentOrder": [
+          {
+            "order": 1,
+            "tag": "p",
+            "isVisible": true,
+            "text": "Psst: have a look at the JavaScript Console 💁"
+          },
+          {
+            "order": 2,
+            "tag": "em",
+            "isVisible": true,
+            "text": "Psst: have a look at the JavaScript Console"
+          },
+          {
+            "order": 3,
+            "tag": "script",
+            "isVisible": false,
+            "text": "// ## Array Cardio Day 2\n\n    const people = [\n      { name: 'Wes', year: 1988 },\n      { name: 'Kait', year: 1986 },\n      { name: 'Irv', year: 1970 },\n      { name: 'Lux', year: 2015 }\n    ];\n\n    const comments = [\n      { text: 'Love this!', id: 523423 },\n      { text: 'Super good', id: 823423 },\n      { text: 'You are the best', id: 2039842 },\n      { text: 'Ramen is my fav food ever', id: 123523 },\n      { text: 'Nice Nice Nice!', id: 542328 }\n    ];\n\n    // Some and Every Checks\n    // Array.prototype.some() // is at least one person 19 or older?\n    // Array.prototype.every() // is everyone 19 or older?\n\n    // Array.prototype.find()\n    // Find is like filter, but instead returns just the one you are looking for\n    // find the comment with the ID of 823423\n\n    // Array.prototype.findIndex()\n    // Find the comment with this ID\n    // delete the comment with the ID of 823423"
+          }
+        ],
+        "visibleElements": [
+          {
+            "tag": "p",
+            "text": "Psst: have a look at the JavaScript Console 💁",
+            "rect": {
+              "x": 8,
+              "y": 16,
+              "width": 1264,
+              "height": 26,
+              "top": 16,
+              "right": 1272,
+              "bottom": 42,
+              "left": 8
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          },
+          {
+            "tag": "em",
+            "text": "Psst: have a look at the JavaScript Console",
+            "rect": {
+              "x": 8,
+              "y": 22,
+              "width": 278.609375,
+              "height": 18,
+              "top": 22,
+              "right": 286.609375,
+              "bottom": 40,
+              "left": 8
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          }
+        ],
+        "interactiveControlCount": 0,
+        "interactiveControls": [],
+        "screenshotPath": "/Users/anshuyadav/JavaScript30-R57-T002/work/R57-T002/baseline/baseline-1280x800.png",
+        "pageErrors": [],
+        "consoleErrors": []
+      }
+    }
+  ]
+}

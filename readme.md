@@ -1,4 +1,4 @@
-﻿![](https://javascript30.com/images/JS3-social-share.png)
+![](https://javascript30.com/images/JS3-social-share.png)
 
 # JavaScript30
 
@@ -79,3 +79,19 @@ These are meant to be 1:1 copies of what is done in the video. If you found a be
 The starter files + solutions will be updated if/when the videos are updated.
 
 Thanks!
+
+## R57-T002 Layout Regression Test
+
+Install the `playwright` devDependency from `package.json` / `package-lock.json`:
+
+```bash
+npm ci
+```
+
+Run the Playwright layout regression test for `07 - Array Cardio Day 2/index-START.html`:
+
+```bash
+node tests/course/r57-t002.mjs
+```
+
+The test checks the page in fresh Chromium contexts at `360 × 800` and `1280 × 800` viewports and writes evidence to `work/R57-T002/`.

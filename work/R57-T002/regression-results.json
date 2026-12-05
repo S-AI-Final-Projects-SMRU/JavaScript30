@@ -1,0 +1,229 @@
+{
+  "timestamp": "2026-12-05T11:41:37.022Z",
+  "versions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "baselineReference": "work/R57-T002/baseline/baseline-results.json",
+  "serverPreflight": {
+    "url": "http://127.0.0.1:53445/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bodyBytes": 1179
+  },
+  "results": [
+    {
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "url": "http://127.0.0.1:53445/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+      "screenshotPath": "/Users/anshuyadav/JavaScript30-R57-T002/work/R57-T002/regression-360x800.png",
+      "expected": {
+        "maxScrollWidth": 360,
+        "horizontalOverflow": false,
+        "anyVisibleElementExtendsBeyondViewportHorizontally": false,
+        "clippedElementCount": 0,
+        "paragraphVisibleText": "Psst: have a look at the JavaScript Console 💁",
+        "visibleContentOrder": [
+          {
+            "tag": "p",
+            "text": "Psst: have a look at the JavaScript Console 💁"
+          },
+          {
+            "tag": "em",
+            "text": "Psst: have a look at the JavaScript Console"
+          }
+        ],
+        "interactiveControlCount": 0,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "horizontalOverflow": false,
+        "visibleTextOrder": "Psst: have a look at the JavaScript Console 💁",
+        "visibleElements": [
+          {
+            "tag": "p",
+            "text": "Psst: have a look at the JavaScript Console 💁",
+            "rect": {
+              "x": 8,
+              "y": 16,
+              "width": 344,
+              "height": 26,
+              "top": 16,
+              "right": 352,
+              "bottom": 42,
+              "left": 8
+            },
+            "styles": {
+              "display": "block",
+              "position": "static",
+              "width": "344px",
+              "maxWidth": "none",
+              "boxSizing": "content-box",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "whiteSpace": "normal"
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          },
+          {
+            "tag": "em",
+            "text": "Psst: have a look at the JavaScript Console",
+            "rect": {
+              "x": 8,
+              "y": 22,
+              "width": 278.609375,
+              "height": 18,
+              "top": 22,
+              "right": 286.609375,
+              "bottom": 40,
+              "left": 8
+            },
+            "styles": {
+              "display": "inline",
+              "position": "static",
+              "width": "auto",
+              "maxWidth": "none",
+              "boxSizing": "content-box",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "whiteSpace": "normal"
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          }
+        ],
+        "clippedElements": [],
+        "scrollableElements": [],
+        "interactiveControlCount": 0,
+        "interactiveControls": [],
+        "pageErrors": [],
+        "consoleErrors": []
+      },
+      "status": "passed",
+      "failureReason": null
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "url": "http://127.0.0.1:53445/07%20-%20Array%20Cardio%20Day%202/index-START.html",
+      "screenshotPath": "/Users/anshuyadav/JavaScript30-R57-T002/work/R57-T002/regression-1280x800.png",
+      "expected": {
+        "maxScrollWidth": 1280,
+        "horizontalOverflow": false,
+        "anyVisibleElementExtendsBeyondViewportHorizontally": false,
+        "clippedElementCount": 0,
+        "paragraphVisibleText": "Psst: have a look at the JavaScript Console 💁",
+        "visibleContentOrder": [
+          {
+            "tag": "p",
+            "text": "Psst: have a look at the JavaScript Console 💁"
+          },
+          {
+            "tag": "em",
+            "text": "Psst: have a look at the JavaScript Console"
+          }
+        ],
+        "interactiveControlCount": 0,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "horizontalOverflow": false,
+        "visibleTextOrder": "Psst: have a look at the JavaScript Console 💁",
+        "visibleElements": [
+          {
+            "tag": "p",
+            "text": "Psst: have a look at the JavaScript Console 💁",
+            "rect": {
+              "x": 8,
+              "y": 16,
+              "width": 1264,
+              "height": 26,
+              "top": 16,
+              "right": 1272,
+              "bottom": 42,
+              "left": 8
+            },
+            "styles": {
+              "display": "block",
+              "position": "static",
+              "width": "1264px",
+              "maxWidth": "none",
+              "boxSizing": "content-box",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "whiteSpace": "normal"
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          },
+          {
+            "tag": "em",
+            "text": "Psst: have a look at the JavaScript Console",
+            "rect": {
+              "x": 8,
+              "y": 22,
+              "width": 278.609375,
+              "height": 18,
+              "top": 22,
+              "right": 286.609375,
+              "bottom": 40,
+              "left": 8
+            },
+            "styles": {
+              "display": "inline",
+              "position": "static",
+              "width": "auto",
+              "maxWidth": "none",
+              "boxSizing": "content-box",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "whiteSpace": "normal"
+            },
+            "extendsBeyondViewportHorizontally": false,
+            "selfClippedHorizontally": false,
+            "selfClippedVertically": false,
+            "selfScrollableHorizontally": false,
+            "selfScrollableVertically": false
+          }
+        ],
+        "clippedElements": [],
+        "scrollableElements": [],
+        "interactiveControlCount": 0,
+        "interactiveControls": [],
+        "pageErrors": [],
+        "consoleErrors": []
+      },
+      "status": "passed",
+      "failureReason": null
+    }
+  ],
+  "cleanupErrors": [],
+  "overallStatus": "passed",
+  "error": null
+}
