@@ -7,7 +7,8 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "node tests/course/r57-t001.mjs"
+    "test": "node tests/course/r57-t001.mjs",
+    "test:r57-t002": "node tests/course/r57-t002.mjs"
   },
   "repository": {
     "type": "git",
