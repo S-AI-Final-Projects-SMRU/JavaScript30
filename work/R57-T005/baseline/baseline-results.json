@@ -1,0 +1,1761 @@
+{
+  "taskId": "R57-T005",
+  "capturedAt": "2026-12-09T17:47:53.865Z",
+  "toolVersions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "inputs": {
+    "starterPath": "13 - Slide in on Scroll/index-START.html",
+    "finishedPath": "13 - Slide in on Scroll/index-FINISHED.html",
+    "viewports": [
+      {
+        "width": 1280,
+        "height": 800
+      },
+      {
+        "width": 360,
+        "height": 800
+      }
+    ],
+    "localFixtures": [
+      "400x400",
+      "400x401",
+      "200x500",
+      "200x200",
+      "16x16-favicon"
+    ]
+  },
+  "expected": {
+    "starter": {
+      "imageCount": 5,
+      "allImagesLoaded": true,
+      "initialActiveCount": 0,
+      "initialOpacity": "0",
+      "scrollChangesActiveState": false,
+      "pageErrorCount": 0,
+      "consoleErrorCount": 0
+    },
+    "finished": {
+      "imageCount": 5,
+      "allImagesLoaded": true,
+      "initialActiveCount": 0,
+      "scrollActivatesImagesWhenHalfShownAndNotScrolledPast": true,
+      "scrollDeactivatesImagesWhenOutsideViewportRange": true,
+      "pageErrorCount": 0,
+      "consoleErrorCount": 0
+    }
+  },
+  "actual": {
+    "starter": {
+      "1280x800": {
+        "url": "http://127.0.0.1:56718/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+        "httpStatus": 200,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "screenshotPath": "/Users/anshuyadav/JavaScript30/work/R57-T005/baseline/baseline-1280x800.png",
+        "routedRequests": [
+          {
+            "url": "http://unsplash.it/400/400",
+            "fixture": "svg:400x400"
+          },
+          {
+            "url": "http://unsplash.it/400/401",
+            "fixture": "svg:400x401"
+          },
+          {
+            "url": "http://unsplash.it/200/500",
+            "fixture": "svg:200x500"
+          },
+          {
+            "url": "http://unsplash.it/200/200",
+            "fixture": "svg:200x200"
+          }
+        ],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "initial": {
+          "scrollY": 0,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "scrollHeight": 5756,
+          "horizontalOverflow": false,
+          "imageCount": 5,
+          "images": [
+            {
+              "index": 0,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 912,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 921.796875,
+                "bottom": 1301.796875,
+                "left": 220,
+                "right": 600,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 1,
+              "src": "http://unsplash.it/400/401",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 401,
+              "width": 400,
+              "height": 401,
+              "offsetTop": 1508,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 1517.8218994140625,
+                "bottom": 1898.7718505859375,
+                "left": 680,
+                "right": 1060,
+                "width": 380,
+                "height": 380.949951171875
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 2,
+              "src": "http://unsplash.it/200/500",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 500,
+              "width": 200,
+              "height": 500,
+              "offsetTop": 2608,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 2620.296875,
+                "bottom": 3095.296875,
+                "left": 275,
+                "right": 465,
+                "width": 190,
+                "height": 475
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 3,
+              "src": "http://unsplash.it/200/200",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 200,
+              "width": 200,
+              "height": 200,
+              "offsetTop": 2752,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 2756.796875,
+                "bottom": 2946.796875,
+                "left": 815,
+                "right": 1005,
+                "width": 190,
+                "height": 190
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 4,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 3728,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 3737.796875,
+                "bottom": 4117.796875,
+                "left": 680,
+                "right": 1060,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": false
+            }
+          ]
+        },
+        "scrollSnapshots": [
+          {
+            "label": "image-0-half-shown",
+            "requestedY": 362,
+            "actualScrollY": 362,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-1-half-shown",
+            "requestedY": 959,
+            "actualScrollY": 959,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-2-half-shown",
+            "requestedY": 2108,
+            "actualScrollY": 2108,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-3-half-shown",
+            "requestedY": 2102,
+            "actualScrollY": 2102,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-4-half-shown",
+            "requestedY": 3178,
+            "actualScrollY": 3178,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "scroll-middle",
+            "requestedY": 2878,
+            "actualScrollY": 2878,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "scroll-bottom",
+            "requestedY": 4956,
+            "actualScrollY": 4956,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          }
+        ],
+        "backToTop": {
+          "scrollY": 0,
+          "activeFlags": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "360x800": {
+        "url": "http://127.0.0.1:56718/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+        "httpStatus": 200,
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "screenshotPath": "/Users/anshuyadav/JavaScript30/work/R57-T005/baseline/baseline-360x800.png",
+        "routedRequests": [
+          {
+            "url": "http://unsplash.it/400/400",
+            "fixture": "svg:400x400"
+          },
+          {
+            "url": "http://unsplash.it/400/401",
+            "fixture": "svg:400x401"
+          },
+          {
+            "url": "http://unsplash.it/200/500",
+            "fixture": "svg:200x500"
+          },
+          {
+            "url": "http://unsplash.it/200/200",
+            "fixture": "svg:200x200"
+          }
+        ],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "initial": {
+          "scrollY": 0,
+          "innerWidth": 360,
+          "innerHeight": 800,
+          "clientWidth": 360,
+          "scrollWidth": 430,
+          "scrollHeight": 11810,
+          "horizontalOverflow": true,
+          "imageCount": 5,
+          "images": [
+            {
+              "index": 0,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 1753,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 1762.796875,
+                "bottom": 2142.796875,
+                "left": -70,
+                "right": 310,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 1,
+              "src": "http://unsplash.it/400/401",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 401,
+              "width": 400,
+              "height": 401,
+              "offsetTop": 2797,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 2806.82177734375,
+                "bottom": 3187.771728515625,
+                "left": 50,
+                "right": 430,
+                "width": 380,
+                "height": 380.949951171875
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 2,
+              "src": "http://unsplash.it/200/500",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 500,
+              "width": 200,
+              "height": 500,
+              "offsetTop": 5018,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 5030.296875,
+                "bottom": 5505.296875,
+                "left": -15,
+                "right": 175,
+                "width": 190,
+                "height": 475
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 3,
+              "src": "http://unsplash.it/200/200",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 200,
+              "width": 200,
+              "height": 200,
+              "offsetTop": 5710,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 5714.796875,
+                "bottom": 5904.796875,
+                "left": 185,
+                "right": 375,
+                "width": 190,
+                "height": 190
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 4,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 7582,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 7591.796875,
+                "bottom": 7971.796875,
+                "left": 50,
+                "right": 430,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": true
+            }
+          ]
+        },
+        "scrollSnapshots": [
+          {
+            "label": "image-0-half-shown",
+            "requestedY": 1203,
+            "actualScrollY": 1203,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-1-half-shown",
+            "requestedY": 2248,
+            "actualScrollY": 2248,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-2-half-shown",
+            "requestedY": 4518,
+            "actualScrollY": 4518,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-3-half-shown",
+            "requestedY": 5060,
+            "actualScrollY": 5060,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-4-half-shown",
+            "requestedY": 7032,
+            "actualScrollY": 7032,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "scroll-middle",
+            "requestedY": 5905,
+            "actualScrollY": 5905,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "scroll-bottom",
+            "requestedY": 11010,
+            "actualScrollY": 11010,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          }
+        ],
+        "backToTop": {
+          "scrollY": 0,
+          "activeFlags": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      }
+    },
+    "finished": {
+      "1280x800": {
+        "url": "http://127.0.0.1:56718/13%20-%20Slide%20in%20on%20Scroll/index-FINISHED.html",
+        "httpStatus": 200,
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "screenshotPath": null,
+        "routedRequests": [
+          {
+            "url": "http://unsplash.it/400/400",
+            "fixture": "svg:400x400"
+          },
+          {
+            "url": "http://unsplash.it/400/401",
+            "fixture": "svg:400x401"
+          },
+          {
+            "url": "http://unsplash.it/200/500",
+            "fixture": "svg:200x500"
+          },
+          {
+            "url": "http://unsplash.it/200/200",
+            "fixture": "svg:200x200"
+          }
+        ],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "initial": {
+          "scrollY": 0,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "scrollHeight": 5756,
+          "horizontalOverflow": false,
+          "imageCount": 5,
+          "images": [
+            {
+              "index": 0,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 912,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 921.796875,
+                "bottom": 1301.796875,
+                "left": 220,
+                "right": 600,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 1,
+              "src": "http://unsplash.it/400/401",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 401,
+              "width": 400,
+              "height": 401,
+              "offsetTop": 1508,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 1517.8218994140625,
+                "bottom": 1898.7718505859375,
+                "left": 680,
+                "right": 1060,
+                "width": 380,
+                "height": 380.949951171875
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 2,
+              "src": "http://unsplash.it/200/500",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 500,
+              "width": 200,
+              "height": 500,
+              "offsetTop": 2608,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 2620.296875,
+                "bottom": 3095.296875,
+                "left": 275,
+                "right": 465,
+                "width": 190,
+                "height": 475
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 3,
+              "src": "http://unsplash.it/200/200",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 200,
+              "width": 200,
+              "height": 200,
+              "offsetTop": 2752,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 2756.796875,
+                "bottom": 2946.796875,
+                "left": 815,
+                "right": 1005,
+                "width": 190,
+                "height": 190
+              },
+              "extendsBeyondViewportHorizontally": false
+            },
+            {
+              "index": 4,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 3728,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 3737.796875,
+                "bottom": 4117.796875,
+                "left": 680,
+                "right": 1060,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": false
+            }
+          ]
+        },
+        "scrollSnapshots": [
+          {
+            "label": "image-0-half-shown",
+            "requestedY": 362,
+            "actualScrollY": 362,
+            "activeFlagsAfterDebounce": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-1-half-shown",
+            "requestedY": 959,
+            "actualScrollY": 959,
+            "activeFlagsAfterDebounce": [
+              true,
+              true,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              true,
+              true,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "1",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-2-half-shown",
+            "requestedY": 2108,
+            "actualScrollY": 2108,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-3-half-shown",
+            "requestedY": 2102,
+            "actualScrollY": 2102,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-4-half-shown",
+            "requestedY": 3178,
+            "actualScrollY": 3178,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)"
+            ]
+          },
+          {
+            "label": "scroll-middle",
+            "requestedY": 2878,
+            "actualScrollY": 2878,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "scroll-bottom",
+            "requestedY": 4956,
+            "actualScrollY": 4956,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          }
+        ],
+        "backToTop": {
+          "scrollY": 0,
+          "activeFlags": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "360x800": {
+        "url": "http://127.0.0.1:56718/13%20-%20Slide%20in%20on%20Scroll/index-FINISHED.html",
+        "httpStatus": 200,
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "screenshotPath": null,
+        "routedRequests": [
+          {
+            "url": "http://unsplash.it/400/400",
+            "fixture": "svg:400x400"
+          },
+          {
+            "url": "http://unsplash.it/400/401",
+            "fixture": "svg:400x401"
+          },
+          {
+            "url": "http://unsplash.it/200/500",
+            "fixture": "svg:200x500"
+          },
+          {
+            "url": "http://unsplash.it/200/200",
+            "fixture": "svg:200x200"
+          }
+        ],
+        "pageErrors": [],
+        "consoleErrors": [],
+        "initial": {
+          "scrollY": 0,
+          "innerWidth": 360,
+          "innerHeight": 800,
+          "clientWidth": 360,
+          "scrollWidth": 430,
+          "scrollHeight": 11810,
+          "horizontalOverflow": true,
+          "imageCount": 5,
+          "images": [
+            {
+              "index": 0,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 1753,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 1762.796875,
+                "bottom": 2142.796875,
+                "left": -70,
+                "right": 310,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 1,
+              "src": "http://unsplash.it/400/401",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 401,
+              "width": 400,
+              "height": 401,
+              "offsetTop": 2797,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 2806.82177734375,
+                "bottom": 3187.771728515625,
+                "left": 50,
+                "right": 430,
+                "width": 380,
+                "height": 380.949951171875
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 2,
+              "src": "http://unsplash.it/200/500",
+              "className": "align-left slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 500,
+              "width": 200,
+              "height": 500,
+              "offsetTop": 5018,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "transition": "0.5s",
+              "float": "left",
+              "marginLeft": "0px",
+              "marginRight": "20px",
+              "rect": {
+                "top": 5030.296875,
+                "bottom": 5505.296875,
+                "left": -15,
+                "right": 175,
+                "width": 190,
+                "height": 475
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 3,
+              "src": "http://unsplash.it/200/200",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 200,
+              "naturalHeight": 200,
+              "width": 200,
+              "height": 200,
+              "offsetTop": 5710,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 5714.796875,
+                "bottom": 5904.796875,
+                "left": 185,
+                "right": 375,
+                "width": 190,
+                "height": 190
+              },
+              "extendsBeyondViewportHorizontally": true
+            },
+            {
+              "index": 4,
+              "src": "http://unsplash.it/400/400",
+              "className": "align-right slide-in",
+              "complete": true,
+              "naturalWidth": 400,
+              "naturalHeight": 400,
+              "width": 400,
+              "height": 400,
+              "offsetTop": 7582,
+              "hasActiveClass": false,
+              "opacity": "0",
+              "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "transition": "0.5s",
+              "float": "right",
+              "marginLeft": "20px",
+              "marginRight": "0px",
+              "rect": {
+                "top": 7591.796875,
+                "bottom": 7971.796875,
+                "left": 50,
+                "right": 430,
+                "width": 380,
+                "height": 380
+              },
+              "extendsBeyondViewportHorizontally": true
+            }
+          ]
+        },
+        "scrollSnapshots": [
+          {
+            "label": "image-0-half-shown",
+            "requestedY": 1203,
+            "actualScrollY": 1203,
+            "activeFlagsAfterDebounce": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              true,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-1-half-shown",
+            "requestedY": 2248,
+            "actualScrollY": 2248,
+            "activeFlagsAfterDebounce": [
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              true,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-2-half-shown",
+            "requestedY": 4518,
+            "actualScrollY": 4518,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              true,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              true,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-3-half-shown",
+            "requestedY": 5060,
+            "actualScrollY": 5060,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              true,
+              true,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "1",
+              "1",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "image-4-half-shown",
+            "requestedY": 7032,
+            "actualScrollY": 7032,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)"
+            ]
+          },
+          {
+            "label": "scroll-middle",
+            "requestedY": 5905,
+            "actualScrollY": 5905,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              true,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              true,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(1, 0, 0, 1, 0, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          },
+          {
+            "label": "scroll-bottom",
+            "requestedY": 11010,
+            "actualScrollY": 11010,
+            "activeFlagsAfterDebounce": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "activeFlagsAfterTransition": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "opacitiesAfterTransition": [
+              "0",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "transformsAfterTransition": [
+              "matrix(0.95, 0, 0, 0.95, -120, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)",
+              "matrix(0.95, 0, 0, 0.95, -60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 60, 0)",
+              "matrix(0.95, 0, 0, 0.95, 120, 0)"
+            ]
+          }
+        ],
+        "backToTop": {
+          "scrollY": 0,
+          "activeFlags": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      }
+    }
+  }
+}
