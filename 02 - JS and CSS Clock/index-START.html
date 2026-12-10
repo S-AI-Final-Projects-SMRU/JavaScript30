@@ -16,14 +16,24 @@
       </div>
     </div>
 
+    <div id="bg-status" class="bg-status" role="status" aria-live="polite" hidden>
+      <span id="bg-status-text"></span>
+      <button id="retry-bg-btn" type="button">Retry background</button>
+    </div>
+
 
   <style>
     html {
       background: #018DED url(https://unsplash.it/1500/1000?image=881&blur=5);
       background-size: cover;
-      font-family: 'helvetica neue';
+      font-family: 'helvetica neue', sans-serif;
       text-align: center;
       font-size: 10px;
+    }
+
+    html.bg-fallback {
+      background-image: none;
+      background-color: #018DED;
     }
 
     body {
@@ -65,11 +75,86 @@
       top: 50%;
     }
 
+    .bg-status {
+      position: fixed;
+      bottom: 1.6rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 1rem 1.6rem;
+      background: rgba(15, 23, 42, 0.92);
+      color: #ffffff;
+      border: 2px solid #ffffff;
+      border-radius: 0.6rem;
+      font-size: 1.6rem;
+      line-height: 1.4;
+      max-width: calc(100vw - 3.2rem);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    .bg-status[hidden] {
+      display: none;
+    }
+
+    #retry-bg-btn {
+      font: inherit;
+      font-size: 1.4rem;
+      font-weight: 600;
+      padding: 0.5rem 1.1rem;
+      color: #0f172a;
+      background: #ffffff;
+      border: none;
+      border-radius: 0.4rem;
+      cursor: pointer;
+    }
+
+    #retry-bg-btn:focus-visible {
+      outline: 3px solid #ffd166;
+      outline-offset: 2px;
+    }
+
+    #retry-bg-btn:disabled {
+      opacity: 0.7;
+      cursor: wait;
+    }
+
   </style>
 
   <script>
+    const BG_IMAGE_URL = 'https://unsplash.it/1500/1000?image=881&blur=5';
+    const rootEl = document.documentElement;
+    const statusEl = document.getElementById('bg-status');
+    const statusTextEl = document.getElementById('bg-status-text');
+    const retryBtn = document.getElementById('retry-bg-btn');
 
+    function loadBackgroundImage(isRetry = false) {
+      if (isRetry) {
+        retryBtn.disabled = true;
+        statusTextEl.textContent = 'Retrying background image...';
+      }
 
+      const probe = new Image();
+      probe.onload = () => {
+        rootEl.classList.remove('bg-fallback');
+        rootEl.style.backgroundImage = `url("${BG_IMAGE_URL}")`;
+        statusTextEl.textContent = '';
+        statusEl.hidden = true;
+        retryBtn.disabled = false;
+      };
+      probe.onerror = () => {
+        rootEl.classList.add('bg-fallback');
+        rootEl.style.backgroundImage = '';
+        statusTextEl.textContent = 'Background image unavailable. Showing solid #018DED fallback.';
+        statusEl.hidden = false;
+        retryBtn.disabled = false;
+      };
+      probe.src = BG_IMAGE_URL;
+    }
+
+    retryBtn.addEventListener('click', () => loadBackgroundImage(true));
+    loadBackgroundImage(false);
   </script>
 </body>
 </html>
