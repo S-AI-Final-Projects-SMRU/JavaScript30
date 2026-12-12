@@ -1,0 +1,571 @@
+{
+  "timestamp": "2026-12-08T15:55:10.064Z",
+  "target": "10 - Hold Shift and Check Checkboxes/index-START.html",
+  "versions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "serverPreflight": {
+    "url": "http://127.0.0.1:54983/10%20-%20Hold%20Shift%20and%20Check%20Checkboxes/index-START.html",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bodyBytes": 2241
+  },
+  "baseline": {
+    "innerWidth": 1280,
+    "clientWidth": 1280,
+    "scrollWidth": 1280,
+    "horizontalOverflow": false,
+    "hasInbox": true,
+    "itemCount": 9,
+    "checkboxCount": 9,
+    "checkedStates": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "labels": [
+      "This is an inbox layout.",
+      "Check one item",
+      "Hold down your Shift key",
+      "Check a lower item",
+      "Everything in between should also be set to checked",
+      "Try to do it without any libraries",
+      "Just regular JavaScript",
+      "Good Luck!",
+      "Don't forget to tweet your result!"
+    ],
+    "htmlBackgroundColor": "rgb(255, 198, 0)",
+    "inboxMaxWidth": "400px",
+    "inboxBackgroundColor": "rgb(255, 255, 255)",
+    "firstParagraphStyle": {
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "textDecorationLine": "none"
+    }
+  },
+  "results": [
+    {
+      "name": "baseline-layout-1280x800",
+      "source": "application",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "inputs": {
+        "url": "http://127.0.0.1:54983/10%20-%20Hold%20Shift%20and%20Check%20Checkboxes/index-START.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "action": "initial load"
+      },
+      "expected": {
+        "hasInbox": true,
+        "itemCount": 9,
+        "checkboxCount": 9,
+        "checkedStates": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "labels": [
+          "This is an inbox layout.",
+          "Check one item",
+          "Hold down your Shift key",
+          "Check a lower item",
+          "Everything in between should also be set to checked",
+          "Try to do it without any libraries",
+          "Just regular JavaScript",
+          "Good Luck!",
+          "Don't forget to tweet your result!"
+        ],
+        "htmlBackgroundColor": "rgb(255, 198, 0)",
+        "inboxMaxWidth": "400px",
+        "inboxBackgroundColor": "rgb(255, 255, 255)",
+        "horizontalOverflow": false,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "innerWidth": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "horizontalOverflow": false,
+        "hasInbox": true,
+        "itemCount": 9,
+        "checkboxCount": 9,
+        "checkedStates": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "labels": [
+          "This is an inbox layout.",
+          "Check one item",
+          "Hold down your Shift key",
+          "Check a lower item",
+          "Everything in between should also be set to checked",
+          "Try to do it without any libraries",
+          "Just regular JavaScript",
+          "Good Luck!",
+          "Don't forget to tweet your result!"
+        ],
+        "htmlBackgroundColor": "rgb(255, 198, 0)",
+        "inboxMaxWidth": "400px",
+        "inboxBackgroundColor": "rgb(255, 255, 255)",
+        "firstParagraphStyle": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "textDecorationLine": "none"
+        }
+      },
+      "screenshotPath": "work/R57-T004/initial-1280x800.png",
+      "pageErrors": [],
+      "consoleErrors": [],
+      "status": "passed",
+      "failureReason": null
+    },
+    {
+      "name": "baseline-layout-360x800",
+      "source": "application",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "inputs": {
+        "url": "http://127.0.0.1:54983/10%20-%20Hold%20Shift%20and%20Check%20Checkboxes/index-START.html",
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "action": "initial load"
+      },
+      "expected": {
+        "hasInbox": true,
+        "itemCount": 9,
+        "checkboxCount": 9,
+        "checkedStates": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "labels": [
+          "This is an inbox layout.",
+          "Check one item",
+          "Hold down your Shift key",
+          "Check a lower item",
+          "Everything in between should also be set to checked",
+          "Try to do it without any libraries",
+          "Just regular JavaScript",
+          "Good Luck!",
+          "Don't forget to tweet your result!"
+        ],
+        "htmlBackgroundColor": "rgb(255, 198, 0)",
+        "inboxMaxWidth": "400px",
+        "inboxBackgroundColor": "rgb(255, 255, 255)",
+        "horizontalOverflow": false,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "innerWidth": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "horizontalOverflow": false,
+        "hasInbox": true,
+        "itemCount": 9,
+        "checkboxCount": 9,
+        "checkedStates": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "labels": [
+          "This is an inbox layout.",
+          "Check one item",
+          "Hold down your Shift key",
+          "Check a lower item",
+          "Everything in between should also be set to checked",
+          "Try to do it without any libraries",
+          "Just regular JavaScript",
+          "Good Luck!",
+          "Don't forget to tweet your result!"
+        ],
+        "htmlBackgroundColor": "rgb(255, 198, 0)",
+        "inboxMaxWidth": "400px",
+        "inboxBackgroundColor": "rgb(255, 255, 255)",
+        "firstParagraphStyle": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "textDecorationLine": "none"
+        }
+      },
+      "screenshotPath": "work/R57-T004/initial-360x800.png",
+      "pageErrors": [],
+      "consoleErrors": [],
+      "status": "passed",
+      "failureReason": null
+    },
+    {
+      "name": "native-checkbox-and-single-event",
+      "source": "application",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "inputs": {
+        "url": "http://127.0.0.1:54983/10%20-%20Hold%20Shift%20and%20Check%20Checkboxes/index-START.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "actions": [
+          "click checkbox[0]",
+          "click checkbox[0]",
+          "click checkbox[1]",
+          "Shift+click checkbox[4]"
+        ]
+      },
+      "expected": {
+        "afterFirstCheck": {
+          "checked": true,
+          "backgroundColor": "rgb(249, 249, 249)",
+          "textDecorationLine": "line-through",
+          "clicks": 1,
+          "changes": 1
+        },
+        "afterFirstUncheck": {
+          "checked": false,
+          "textDecorationLine": "none",
+          "clicks": 2,
+          "changes": 2
+        },
+        "afterShiftClick": {
+          "states": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "clicks": 4,
+          "changes": 4
+        },
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "afterFirstCheck": {
+          "checked": true,
+          "pStyle": {
+            "backgroundColor": "rgb(249, 249, 249)",
+            "textDecorationLine": "line-through"
+          },
+          "counts": {
+            "clicks": 1,
+            "changes": 1,
+            "perCheckboxChanges": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "afterFirstUncheck": {
+          "checked": false,
+          "pDecoration": "none",
+          "counts": {
+            "clicks": 2,
+            "changes": 2,
+            "perCheckboxChanges": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "afterShiftClick": {
+          "states": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "counts": {
+            "clicks": 4,
+            "changes": 4,
+            "perCheckboxChanges": [
+              2,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "checkedScreenshotPath": "work/R57-T004/checked-1280x800.png"
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "status": "passed",
+      "failureReason": null
+    },
+    {
+      "name": "repeated-interactions-dom-stability",
+      "source": "application",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "inputs": {
+        "url": "http://127.0.0.1:54983/10%20-%20Hold%20Shift%20and%20Check%20Checkboxes/index-START.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "cycles": 3,
+        "interactionsPerCycle": 18
+      },
+      "expected": {
+        "totalClicks": 54,
+        "totalChanges": 54,
+        "perCheckboxChanges": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "itemCount": 9,
+        "checkboxCount": 9,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "cycles": 3,
+        "expectedInteractions": 54,
+        "counts": {
+          "clicks": 54,
+          "changes": 54,
+          "perCheckboxChanges": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "domCounts": {
+          "items": 9,
+          "checkboxes": 9
+        }
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "status": "passed",
+      "failureReason": null
+    },
+    {
+      "name": "reload-lifecycle",
+      "source": "application",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "inputs": {
+        "url": "http://127.0.0.1:54983/10%20-%20Hold%20Shift%20and%20Check%20Checkboxes/index-START.html",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "actions": [
+          "click [0, 3, 6]",
+          "page.reload()",
+          "click [2]"
+        ]
+      },
+      "expected": {
+        "checkedStatesAfterReload": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "itemCountAfterReload": 9,
+        "clicksAfterReload": 1,
+        "changesAfterReload": 1,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "afterReload": {
+          "innerWidth": 1280,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "horizontalOverflow": false,
+          "hasInbox": true,
+          "itemCount": 9,
+          "checkboxCount": 9,
+          "checkedStates": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "labels": [
+            "This is an inbox layout.",
+            "Check one item",
+            "Hold down your Shift key",
+            "Check a lower item",
+            "Everything in between should also be set to checked",
+            "Try to do it without any libraries",
+            "Just regular JavaScript",
+            "Good Luck!",
+            "Don't forget to tweet your result!"
+          ],
+          "htmlBackgroundColor": "rgb(255, 198, 0)",
+          "inboxMaxWidth": "400px",
+          "inboxBackgroundColor": "rgb(255, 255, 255)",
+          "firstParagraphStyle": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "textDecorationLine": "none"
+          }
+        },
+        "countsAfterReload": {
+          "clicks": 1,
+          "changes": 1,
+          "perCheckboxChanges": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "status": "passed",
+      "failureReason": null
+    },
+    {
+      "name": "isolated-harness-lifecycle-and-style-toggles",
+      "source": "isolated-harness",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "inputs": {
+        "note": "Test-only isolated lifecycle harness; index-START.html has no JS initialization lifecycle.",
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "initCalls": 3,
+        "clickIndexWhileActive": 0,
+        "destroyCalls": 1,
+        "clickIndexAfterDestroy": 1,
+        "styleToggleCycles": 10
+      },
+      "expected": {
+        "callbacksAfterThreeInitsAndOneClick": 1,
+        "callbacksAfterDestroyAndClick": 1,
+        "allStyleToggleCyclesPassed": true,
+        "domItemCount": 9,
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0
+      },
+      "actual": {
+        "callbacksAfterInitAndClick": 1,
+        "callbacksAfterDestroyAndClick": 1,
+        "toggleCycles": 10,
+        "allCyclesPassed": true,
+        "domItemCount": 9
+      },
+      "pageErrors": [],
+      "consoleErrors": [],
+      "status": "passed",
+      "failureReason": null
+    }
+  ],
+  "cleanupErrors": [],
+  "overallStatus": "passed",
+  "error": null
+}
