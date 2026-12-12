@@ -1,0 +1,1196 @@
+{
+  "taskId": "R57-T005",
+  "executedAt": "2026-12-09T18:20:46.048Z",
+  "toolVersions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "serverReadiness": {
+    "url": "http://127.0.0.1:56868/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bodyBytes": 13732
+  },
+  "status": "passed",
+  "starter": {
+    "desktopContext1": {
+      "contextLabel": "context-1",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "url": "http://127.0.0.1:56868/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+      "httpStatus": 200,
+      "screenshotPath": "/Users/anshuyadav/JavaScript30/work/R57-T005/regression-1280x800.png",
+      "routedRequests": [
+        {
+          "url": "http://unsplash.it/400/400",
+          "fixture": "svg:400x400"
+        },
+        {
+          "url": "http://unsplash.it/400/401",
+          "fixture": "svg:400x401"
+        },
+        {
+          "url": "http://unsplash.it/200/500",
+          "fixture": "svg:200x500"
+        },
+        {
+          "url": "http://unsplash.it/200/200",
+          "fixture": "svg:200x200"
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "initial": {
+        "scrollY": 0,
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "scrollHeight": 5756,
+        "horizontalOverflow": false,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 912,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 1508,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 2608,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 2752,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 3728,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          }
+        ]
+      },
+      "normalizedInitial": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "scrollHeight": 5756,
+        "horizontalOverflow": false,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 912,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 1508,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 2608,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 2752,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 3728,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          }
+        ]
+      },
+      "scrollChecks": [
+        {
+          "label": "image-0-half-shown",
+          "scrollY": 362,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-1-half-shown",
+          "scrollY": 959,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-2-half-shown",
+          "scrollY": 2108,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-3-half-shown",
+          "scrollY": 2102,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-4-half-shown",
+          "scrollY": 3178,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "scroll-bottom",
+          "scrollY": 4956,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "desktopContext2": {
+      "contextLabel": "context-2",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "url": "http://127.0.0.1:56868/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+      "httpStatus": 200,
+      "screenshotPath": null,
+      "routedRequests": [
+        {
+          "url": "http://unsplash.it/400/400",
+          "fixture": "svg:400x400"
+        },
+        {
+          "url": "http://unsplash.it/400/401",
+          "fixture": "svg:400x401"
+        },
+        {
+          "url": "http://unsplash.it/200/500",
+          "fixture": "svg:200x500"
+        },
+        {
+          "url": "http://unsplash.it/200/200",
+          "fixture": "svg:200x200"
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "initial": {
+        "scrollY": 0,
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "scrollHeight": 5756,
+        "horizontalOverflow": false,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 912,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 1508,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 2608,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 2752,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 3728,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": false
+          }
+        ]
+      },
+      "normalizedInitial": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "scrollHeight": 5756,
+        "horizontalOverflow": false,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 912,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 1508,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 2608,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 2752,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 3728,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          }
+        ]
+      },
+      "scrollChecks": [
+        {
+          "label": "image-0-half-shown",
+          "scrollY": 362,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-1-half-shown",
+          "scrollY": 959,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-2-half-shown",
+          "scrollY": 2108,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-3-half-shown",
+          "scrollY": 2102,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-4-half-shown",
+          "scrollY": 3178,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "scroll-bottom",
+          "scrollY": 4956,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "desktopContextsIdentical": true,
+    "mobileContext1": {
+      "contextLabel": "context-3",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "url": "http://127.0.0.1:56868/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+      "httpStatus": 200,
+      "screenshotPath": "/Users/anshuyadav/JavaScript30/work/R57-T005/regression-360x800.png",
+      "routedRequests": [
+        {
+          "url": "http://unsplash.it/400/400",
+          "fixture": "svg:400x400"
+        },
+        {
+          "url": "http://unsplash.it/400/401",
+          "fixture": "svg:400x401"
+        },
+        {
+          "url": "http://unsplash.it/200/500",
+          "fixture": "svg:200x500"
+        },
+        {
+          "url": "http://unsplash.it/200/200",
+          "fixture": "svg:200x200"
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "initial": {
+        "scrollY": 0,
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 430,
+        "scrollHeight": 11810,
+        "horizontalOverflow": true,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 1753,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 2797,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 5018,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 5710,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 7582,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          }
+        ]
+      },
+      "normalizedInitial": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 430,
+        "scrollHeight": 11810,
+        "horizontalOverflow": true,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 1753,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 2797,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 5018,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 5710,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 7582,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          }
+        ]
+      },
+      "scrollChecks": [
+        {
+          "label": "image-0-half-shown",
+          "scrollY": 1203,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-1-half-shown",
+          "scrollY": 2248,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-2-half-shown",
+          "scrollY": 4518,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-3-half-shown",
+          "scrollY": 5060,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-4-half-shown",
+          "scrollY": 7032,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "scroll-bottom",
+          "scrollY": 11010,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "mobileContext2": {
+      "contextLabel": "context-4",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "url": "http://127.0.0.1:56868/13%20-%20Slide%20in%20on%20Scroll/index-START.html",
+      "httpStatus": 200,
+      "screenshotPath": null,
+      "routedRequests": [
+        {
+          "url": "http://unsplash.it/400/400",
+          "fixture": "svg:400x400"
+        },
+        {
+          "url": "http://unsplash.it/400/401",
+          "fixture": "svg:400x401"
+        },
+        {
+          "url": "http://unsplash.it/200/500",
+          "fixture": "svg:200x500"
+        },
+        {
+          "url": "http://unsplash.it/200/200",
+          "fixture": "svg:200x200"
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "initial": {
+        "scrollY": 0,
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 430,
+        "scrollHeight": 11810,
+        "horizontalOverflow": true,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 1753,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 2797,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 5018,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 5710,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 7582,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s",
+            "extendsBeyondViewportHorizontally": true
+          }
+        ]
+      },
+      "normalizedInitial": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 430,
+        "scrollHeight": 11810,
+        "horizontalOverflow": true,
+        "activeElementCount": 0,
+        "imageCount": 5,
+        "images": [
+          {
+            "index": 0,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 1753,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 1,
+            "src": "http://unsplash.it/400/401",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 401,
+            "width": 400,
+            "height": 401,
+            "offsetTop": 2797,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 2,
+            "src": "http://unsplash.it/200/500",
+            "className": "align-left slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 500,
+            "width": 200,
+            "height": 500,
+            "offsetTop": 5018,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, -60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 3,
+            "src": "http://unsplash.it/200/200",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 200,
+            "naturalHeight": 200,
+            "width": 200,
+            "height": 200,
+            "offsetTop": 5710,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 60, 0)",
+            "transition": "0.5s"
+          },
+          {
+            "index": 4,
+            "src": "http://unsplash.it/400/400",
+            "className": "align-right slide-in",
+            "complete": true,
+            "naturalWidth": 400,
+            "naturalHeight": 400,
+            "width": 400,
+            "height": 400,
+            "offsetTop": 7582,
+            "hasActiveClass": false,
+            "opacity": "0",
+            "transform": "matrix(0.95, 0, 0, 0.95, 120, 0)",
+            "transition": "0.5s"
+          }
+        ]
+      },
+      "scrollChecks": [
+        {
+          "label": "image-0-half-shown",
+          "scrollY": 1203,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-1-half-shown",
+          "scrollY": 2248,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-2-half-shown",
+          "scrollY": 4518,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-3-half-shown",
+          "scrollY": 5060,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "image-4-half-shown",
+          "scrollY": 7032,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "scroll-bottom",
+          "scrollY": 11010,
+          "activeElementCount": 0,
+          "opacities": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "mobileContextsIdentical": true,
+    "observedMobileHorizontalOverflow": {
+      "clientWidth": 360,
+      "scrollWidth": 430,
+      "horizontalOverflow": true
+    }
+  },
+  "finishedReference": {
+    "url": "http://127.0.0.1:56868/13%20-%20Slide%20in%20on%20Scroll/index-FINISHED.html",
+    "httpStatus": 200,
+    "pageErrors": [],
+    "consoleErrors": [],
+    "initialActive": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "atImage0Active": [
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "atImage2Active": [
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "atBottomActive": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}
