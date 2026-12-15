@@ -61,7 +61,14 @@ h1 {
   border: 0;
   font-size: 2rem;
   background: #F7F7F7;
-  outline: 0;
+}
+
+.voiceinator input:focus-visible,
+.voiceinator button:focus-visible,
+.voiceinator select:focus-visible,
+.voiceinator textarea:focus-visible {
+  outline: 3px solid #1a1a1a;
+  outline-offset: 2px;
 }
 
 textarea {

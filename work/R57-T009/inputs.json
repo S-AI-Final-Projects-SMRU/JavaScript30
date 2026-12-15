@@ -1,0 +1,43 @@
+{
+  "task": "R57-T009",
+  "targetUrlPath": "/23 - Speech Synthesis/index-START.html",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "name": "mobile",
+      "width": 360,
+      "height": 800
+    }
+  ],
+  "reducedMotionModes": [
+    "no-preference",
+    "reduce"
+  ],
+  "focusableSelectors": [
+    "#voices",
+    "input[name=\"rate\"]",
+    "input[name=\"pitch\"]",
+    "textarea[name=\"text\"]",
+    "#stop",
+    "#speak"
+  ],
+  "speechSynthesisStub": {
+    "voices": [
+      {
+        "name": "Mock English US",
+        "lang": "en-US",
+        "default": true
+      },
+      {
+        "name": "Mock English UK",
+        "lang": "en-GB",
+        "default": false
+      }
+    ]
+  },
+  "sampleText": "Testing accessible speech controls."
+}

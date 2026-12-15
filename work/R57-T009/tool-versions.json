@@ -1,0 +1,7 @@
+{
+  "node": "v26.14.0",
+  "npm": "11.21.3",
+  "playwright": "1.65.2",
+  "chromium": "159.0.8154.6",
+  "os": "darwin arm64"
+}

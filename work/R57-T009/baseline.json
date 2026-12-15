@@ -1,0 +1,922 @@
+{
+  "task": "R57-T009",
+  "capturedAt": "2026-12-14T17:02:03.632Z",
+  "target": "23 - Speech Synthesis/index-START.html",
+  "commit": "6ec6ec2",
+  "motionPresent": false,
+  "defectObserved": "style.css applies outline: 0 to .voiceinator input, button, select, textarea, suppressing visible keyboard focus on all 6 interactive controls.",
+  "configurations": {
+    "1280x800_no-preference": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "domAndLayout": {
+        "viewport": {
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "scrollHeight": 800
+        },
+        "reducedMotionMatches": false,
+        "elements": {
+          "container": {
+            "tag": "DIV",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 390,
+              "y": 100,
+              "width": 500,
+              "height": 600,
+              "right": 890,
+              "bottom": 700
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "h1": {
+            "tag": "H1",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 390,
+              "y": 100,
+              "width": 500,
+              "height": 94,
+              "right": 890,
+              "bottom": 194
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "voices": {
+            "tag": "SELECT",
+            "id": "voices",
+            "name": "voice",
+            "rect": {
+              "x": 410,
+              "y": 214,
+              "width": 460,
+              "height": 44,
+              "right": 870,
+              "bottom": 258
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "rate": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "rate",
+            "rect": {
+              "x": 410,
+              "y": 290,
+              "width": 460,
+              "height": 36,
+              "right": 870,
+              "bottom": 326
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "pitch": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "pitch",
+            "rect": {
+              "x": 410,
+              "y": 358,
+              "width": 460,
+              "height": 36,
+              "right": 870,
+              "bottom": 394
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "text": {
+            "tag": "TEXTAREA",
+            "id": null,
+            "name": "text",
+            "rect": {
+              "x": 410,
+              "y": 404,
+              "width": 460,
+              "height": 200,
+              "right": 870,
+              "bottom": 604
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "stop": {
+            "tag": "BUTTON",
+            "id": "stop",
+            "name": null,
+            "rect": {
+              "x": 410,
+              "y": 624,
+              "width": 225,
+              "height": 56,
+              "right": 635,
+              "bottom": 680
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "speak": {
+            "tag": "BUTTON",
+            "id": "speak",
+            "name": null,
+            "rect": {
+              "x": 645,
+              "y": 624,
+              "width": 225,
+              "height": 56,
+              "right": 870,
+              "bottom": 680
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          }
+        }
+      },
+      "tabOrder": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BODY"
+        }
+      ]
+    },
+    "1280x800_reduce": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "domAndLayout": {
+        "viewport": {
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "scrollHeight": 800
+        },
+        "reducedMotionMatches": true,
+        "elements": {
+          "container": {
+            "tag": "DIV",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 390,
+              "y": 94,
+              "width": 500,
+              "height": 613,
+              "right": 890,
+              "bottom": 707
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "h1": {
+            "tag": "H1",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 390,
+              "y": 94,
+              "width": 500,
+              "height": 103,
+              "right": 890,
+              "bottom": 197
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "voices": {
+            "tag": "SELECT",
+            "id": "voices",
+            "name": "voice",
+            "rect": {
+              "x": 410,
+              "y": 217,
+              "width": 460,
+              "height": 44,
+              "right": 870,
+              "bottom": 261
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "rate": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "rate",
+            "rect": {
+              "x": 410,
+              "y": 293,
+              "width": 460,
+              "height": 36,
+              "right": 870,
+              "bottom": 329
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "pitch": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "pitch",
+            "rect": {
+              "x": 410,
+              "y": 361,
+              "width": 460,
+              "height": 36,
+              "right": 870,
+              "bottom": 397
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "text": {
+            "tag": "TEXTAREA",
+            "id": null,
+            "name": "text",
+            "rect": {
+              "x": 410,
+              "y": 407,
+              "width": 460,
+              "height": 200,
+              "right": 870,
+              "bottom": 607
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "stop": {
+            "tag": "BUTTON",
+            "id": "stop",
+            "name": null,
+            "rect": {
+              "x": 410,
+              "y": 627,
+              "width": 225,
+              "height": 60,
+              "right": 635,
+              "bottom": 687
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "speak": {
+            "tag": "BUTTON",
+            "id": "speak",
+            "name": null,
+            "rect": {
+              "x": 645,
+              "y": 627,
+              "width": 225,
+              "height": 60,
+              "right": 870,
+              "bottom": 687
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          }
+        }
+      },
+      "tabOrder": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BODY"
+        }
+      ]
+    },
+    "360x800_no-preference": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "domAndLayout": {
+        "viewport": {
+          "innerWidth": 360,
+          "innerHeight": 800,
+          "scrollWidth": 360,
+          "scrollHeight": 800
+        },
+        "reducedMotionMatches": false,
+        "elements": {
+          "container": {
+            "tag": "DIV",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 0,
+              "y": 50,
+              "width": 360,
+              "height": 701,
+              "right": 360,
+              "bottom": 751
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "h1": {
+            "tag": "H1",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 0,
+              "y": 50,
+              "width": 360,
+              "height": 191,
+              "right": 360,
+              "bottom": 241
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "voices": {
+            "tag": "SELECT",
+            "id": "voices",
+            "name": "voice",
+            "rect": {
+              "x": 20,
+              "y": 261,
+              "width": 320,
+              "height": 44,
+              "right": 340,
+              "bottom": 305
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "rate": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "rate",
+            "rect": {
+              "x": 20,
+              "y": 337,
+              "width": 320,
+              "height": 36,
+              "right": 340,
+              "bottom": 373
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "pitch": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "pitch",
+            "rect": {
+              "x": 20,
+              "y": 405,
+              "width": 320,
+              "height": 36,
+              "right": 340,
+              "bottom": 441
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "text": {
+            "tag": "TEXTAREA",
+            "id": null,
+            "name": "text",
+            "rect": {
+              "x": 20,
+              "y": 451,
+              "width": 320,
+              "height": 200,
+              "right": 340,
+              "bottom": 651
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "stop": {
+            "tag": "BUTTON",
+            "id": "stop",
+            "name": null,
+            "rect": {
+              "x": 20,
+              "y": 671,
+              "width": 157,
+              "height": 60,
+              "right": 177,
+              "bottom": 731
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "speak": {
+            "tag": "BUTTON",
+            "id": "speak",
+            "name": null,
+            "rect": {
+              "x": 183,
+              "y": 671,
+              "width": 157,
+              "height": 60,
+              "right": 340,
+              "bottom": 731
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          }
+        }
+      },
+      "tabOrder": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BODY"
+        }
+      ]
+    },
+    "360x800_reduce": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "domAndLayout": {
+        "viewport": {
+          "innerWidth": 360,
+          "innerHeight": 800,
+          "scrollWidth": 360,
+          "scrollHeight": 800
+        },
+        "reducedMotionMatches": true,
+        "elements": {
+          "container": {
+            "tag": "DIV",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 0,
+              "y": 50,
+              "width": 360,
+              "height": 701,
+              "right": 360,
+              "bottom": 751
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "h1": {
+            "tag": "H1",
+            "id": null,
+            "name": null,
+            "rect": {
+              "x": 0,
+              "y": 50,
+              "width": 360,
+              "height": 191,
+              "right": 360,
+              "bottom": 241
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "voices": {
+            "tag": "SELECT",
+            "id": "voices",
+            "name": "voice",
+            "rect": {
+              "x": 20,
+              "y": 261,
+              "width": 320,
+              "height": 44,
+              "right": 340,
+              "bottom": 305
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "rate": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "rate",
+            "rect": {
+              "x": 20,
+              "y": 337,
+              "width": 320,
+              "height": 36,
+              "right": 340,
+              "bottom": 373
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "pitch": {
+            "tag": "INPUT",
+            "id": null,
+            "name": "pitch",
+            "rect": {
+              "x": 20,
+              "y": 405,
+              "width": 320,
+              "height": 36,
+              "right": 340,
+              "bottom": 441
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "text": {
+            "tag": "TEXTAREA",
+            "id": null,
+            "name": "text",
+            "rect": {
+              "x": 20,
+              "y": 451,
+              "width": 320,
+              "height": 200,
+              "right": 340,
+              "bottom": 651
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "stop": {
+            "tag": "BUTTON",
+            "id": "stop",
+            "name": null,
+            "rect": {
+              "x": 20,
+              "y": 671,
+              "width": 157,
+              "height": 60,
+              "right": 177,
+              "bottom": 731
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          },
+          "speak": {
+            "tag": "BUTTON",
+            "id": "speak",
+            "name": null,
+            "rect": {
+              "x": 183,
+              "y": 671,
+              "width": 157,
+              "height": 60,
+              "right": 340,
+              "bottom": 731
+            },
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionProperty": "all",
+            "transitionDuration": "0s"
+          }
+        }
+      },
+      "tabOrder": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "type": "range",
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(16, 16, 16)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "type": null,
+          "outlineStyle": "none",
+          "outlineWidth": "0px",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "inViewport": true
+        },
+        {
+          "tag": "BODY"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "task": "R57-T009",
+  "ranAt": "2026-12-14T17:05:27.277Z",
+  "target": "/23%20-%20Speech%20Synthesis/index-START.html",
+  "serverReadiness": {
+    "url": "http://127.0.0.1:56760/23%20-%20Speech%20Synthesis/index-START.html",
+    "statusCode": 200
+  },
+  "totalConfigurations": 4,
+  "passedConfigurations": 4,
+  "allPassed": true,
+  "runs": [
+    {
+      "viewport": "1280x800",
+      "reducedMotion": "no-preference",
+      "passed": true,
+      "layoutAndMotion": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "scrollWidth": 1280,
+        "scrollHeight": 800,
+        "reducedMotionMatches": false,
+        "containerRect": {
+          "left": 390,
+          "top": 100,
+          "right": 890,
+          "bottom": 700,
+          "width": 500,
+          "height": 600
+        },
+        "animatedElements": [],
+        "runningAnimationsCount": 0,
+        "hasSpeechSynthesis": true,
+        "stubbedVoiceCount": 2
+      },
+      "focusResults": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        }
+      ],
+      "controlValues": {
+        "voiceValue": "",
+        "rateValue": "1.5",
+        "pitchValue": "1.2",
+        "textValue": "Testing accessible speech controls.",
+        "stopText": "Stop!",
+        "speakText": "Speak"
+      },
+      "screenshotFile": "screenshot-1280x800.png",
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "1280x800",
+      "reducedMotion": "reduce",
+      "passed": true,
+      "layoutAndMotion": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "scrollWidth": 1280,
+        "scrollHeight": 800,
+        "reducedMotionMatches": true,
+        "containerRect": {
+          "left": 390,
+          "top": 100,
+          "right": 890,
+          "bottom": 700,
+          "width": 500,
+          "height": 600
+        },
+        "animatedElements": [],
+        "runningAnimationsCount": 0,
+        "hasSpeechSynthesis": true,
+        "stubbedVoiceCount": 2
+      },
+      "focusResults": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        }
+      ],
+      "controlValues": {
+        "voiceValue": "",
+        "rateValue": "1.5",
+        "pitchValue": "1.2",
+        "textValue": "Testing accessible speech controls.",
+        "stopText": "Stop!",
+        "speakText": "Speak"
+      },
+      "screenshotFile": null,
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "reducedMotion": "no-preference",
+      "passed": true,
+      "layoutAndMotion": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "scrollWidth": 360,
+        "scrollHeight": 800,
+        "reducedMotionMatches": false,
+        "containerRect": {
+          "left": 0,
+          "top": 61,
+          "right": 360,
+          "bottom": 740,
+          "width": 360,
+          "height": 679
+        },
+        "animatedElements": [],
+        "runningAnimationsCount": 0,
+        "hasSpeechSynthesis": true,
+        "stubbedVoiceCount": 2
+      },
+      "focusResults": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        }
+      ],
+      "controlValues": {
+        "voiceValue": "",
+        "rateValue": "1.5",
+        "pitchValue": "1.2",
+        "textValue": "Testing accessible speech controls.",
+        "stopText": "Stop!",
+        "speakText": "Speak"
+      },
+      "screenshotFile": "screenshot-360x800.png",
+      "consoleErrors": [],
+      "pageErrors": []
+    },
+    {
+      "viewport": "360x800",
+      "reducedMotion": "reduce",
+      "passed": true,
+      "layoutAndMotion": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "scrollWidth": 360,
+        "scrollHeight": 800,
+        "reducedMotionMatches": true,
+        "containerRect": {
+          "left": 0,
+          "top": 61,
+          "right": 360,
+          "bottom": 740,
+          "width": 360,
+          "height": 679
+        },
+        "animatedElements": [],
+        "runningAnimationsCount": 0,
+        "hasSpeechSynthesis": true,
+        "stubbedVoiceCount": 2
+      },
+      "focusResults": [
+        {
+          "tag": "SELECT",
+          "id": "voices",
+          "name": "voice",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "rate",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "INPUT",
+          "id": null,
+          "name": "pitch",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "TEXTAREA",
+          "id": null,
+          "name": "text",
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "speak",
+          "name": null,
+          "matchesFocusVisible": true,
+          "outlineStyle": "solid",
+          "outlineWidth": "3px",
+          "outlineWidthPx": 3,
+          "outlineColor": "rgb(26, 26, 26)",
+          "outlineOffset": "2px",
+          "inViewport": true,
+          "outlineNotClippedByContainer": true
+        }
+      ],
+      "controlValues": {
+        "voiceValue": "",
+        "rateValue": "1.5",
+        "pitchValue": "1.2",
+        "textValue": "Testing accessible speech controls.",
+        "stopText": "Stop!",
+        "speakText": "Speak"
+      },
+      "screenshotFile": null,
+      "consoleErrors": [],
+      "pageErrors": []
+    }
+  ]
+}
