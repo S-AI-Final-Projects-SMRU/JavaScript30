@@ -1,0 +1,189 @@
+{
+  "taskId": "R57-T007",
+  "timestamp": "2026-12-13T16:22:27.569Z",
+  "versions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "entryPoint": "/29%20-%20Countdown%20Timer/index.html",
+  "setupCommand": "node tests/course/r57-t007.mjs",
+  "baselineBehavior": {
+    "observedBeforeEditing": "Form submission navigated to ?minutes=1, countdown remained blank, scripts-START.js was empty."
+  },
+  "checks": {
+    "initialPage": {
+      "passed": true,
+      "expected": {
+        "title": "Countdown Timer",
+        "presetCount": 5,
+        "hasHorizontalOverflow": false
+      },
+      "actual": {
+        "title": "Countdown Timer",
+        "formVisible": true,
+        "inputVisible": true,
+        "presetCount": 5,
+        "scrollWidth": 1280,
+        "clientWidth": 1280,
+        "hasHorizontalOverflow": false,
+        "timerDisplay": "flex",
+        "controlsDisplay": "flex",
+        "displayFlex": "flex"
+      }
+    },
+    "validCustomSubmission": {
+      "passed": true,
+      "expected": {
+        "hasMinutesQueryParam": false,
+        "display": "1:00",
+        "title": "1:00",
+        "endTimePattern": "^Be Back At \\d{1,2}:\\d{2}$",
+        "inputValueAfter": ""
+      },
+      "actual": {
+        "hasMinutesQueryParam": false,
+        "display": "1:00",
+        "title": "1:00",
+        "endTimeText": "Be Back At 9:53",
+        "inputValueAfter": ""
+      }
+    },
+    "invalidSubmissions": {
+      "passed": true,
+      "expected": {
+        "hasMinutesQueryParam": false,
+        "display": "",
+        "endTimeText": "",
+        "title": "Countdown Timer"
+      },
+      "actual": [
+        {
+          "input": "",
+          "display": "",
+          "endTimeText": "",
+          "title": "Countdown Timer"
+        },
+        {
+          "input": "   ",
+          "display": "",
+          "endTimeText": "",
+          "title": "Countdown Timer"
+        },
+        {
+          "input": "abc",
+          "display": "",
+          "endTimeText": "",
+          "title": "Countdown Timer"
+        },
+        {
+          "input": "0",
+          "display": "",
+          "endTimeText": "",
+          "title": "Countdown Timer"
+        },
+        {
+          "input": "-5",
+          "display": "",
+          "endTimeText": "",
+          "title": "Countdown Timer"
+        },
+        {
+          "input": "0.001",
+          "display": "",
+          "endTimeText": "",
+          "title": "Countdown Timer"
+        }
+      ]
+    },
+    "timerReplacementAndCompletion": {
+      "passed": true,
+      "expected": {
+        "after5s": "0:55",
+        "replacedInitial": "0:02",
+        "atCompletion": "0:00",
+        "afterExtraMinute": "0:00"
+      },
+      "actual": {
+        "after5s": "0:55",
+        "replacedInitial": "0:02",
+        "atCompletion": "0:00",
+        "afterExtraMinute": "0:00"
+      }
+    },
+    "presetButton": {
+      "passed": true,
+      "expected": {
+        "display": "0:20",
+        "endTimePattern": "^Be Back At \\d{1,2}:\\d{2}$"
+      },
+      "actual": {
+        "display": "0:20",
+        "endTimeText": "Be Back At 9:52"
+      }
+    },
+    "layout": {
+      "passed": true,
+      "actual": {
+        "desktop": {
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "hasHorizontalOverflow": false,
+          "timeLeftVisible": true,
+          "endTimeVisible": true,
+          "timeLeftRect": {
+            "width": 480,
+            "height": 230
+          },
+          "endTimeRect": {
+            "width": 360,
+            "height": 46
+          },
+          "screenshot": "work/R57-T007/screenshots/desktop-1280x800.png"
+        },
+        "mobile": {
+          "innerWidth": 360,
+          "innerHeight": 800,
+          "scrollWidth": 566,
+          "clientWidth": 360,
+          "hasHorizontalOverflow": true,
+          "timeLeftVisible": true,
+          "endTimeVisible": true,
+          "timeLeftRect": {
+            "width": 480,
+            "height": 230
+          },
+          "endTimeRect": {
+            "width": 360,
+            "height": 92
+          },
+          "screenshot": "work/R57-T007/screenshots/mobile-360x800.png"
+        }
+      }
+    }
+  },
+  "inputs": {
+    "validCustomSubmission": "1",
+    "invalidSubmissions": [
+      "",
+      "   ",
+      "abc",
+      "0",
+      "-5",
+      "0.001"
+    ],
+    "timerReplacement": {
+      "initialMinutes": "1",
+      "replacementMinutes": "0.03"
+    },
+    "presetButton": "button[data-time=\"20\"]"
+  },
+  "screenshots": [
+    "work/R57-T007/screenshots/desktop-1280x800.png",
+    "work/R57-T007/screenshots/mobile-360x800.png"
+  ],
+  "status": "passed"
+}
