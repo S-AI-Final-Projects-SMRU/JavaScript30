@@ -1,0 +1,613 @@
+{
+  "taskId": "R57-T006",
+  "executedAt": "2026-12-13T15:51:58.297Z",
+  "toolVersions": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "serverReadiness": {
+    "url": "http://127.0.0.1:54624/05%20-%20Flex%20Panel%20Gallery/index-FINISHED.html",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bodyBytes": 5876
+  },
+  "status": "passed",
+  "baselineStarter": [
+    {
+      "viewport": "1280x800",
+      "expected": {
+        "panelCount": 5,
+        "panelsDisplay": "block",
+        "horizontalOverflow": false,
+        "firstPanelOpenAfterClick": false,
+        "pageErrors": 0,
+        "consoleErrors": 0
+      },
+      "actual": {
+        "panelCount": 5,
+        "panelsDisplay": "block",
+        "horizontalOverflow": false,
+        "firstPanelOpenAfterClick": false,
+        "pageErrors": 0,
+        "consoleErrors": 0
+      },
+      "initial": {
+        "innerWidth": 1280,
+        "innerHeight": 800,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "horizontalOverflow": false,
+        "hasNoFlexboxClass": false,
+        "panelsDisplay": "block",
+        "panelsOverflow": "hidden",
+        "fallbackNoticeDisplay": null,
+        "fallbackNoticeText": null,
+        "panelCount": 5,
+        "panels": [
+          {
+            "index": 0,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 1280,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Hey",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Let's",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Dance",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 1280,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Give",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Take",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Receive",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 1280,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Experience",
+                "visibleInDocument": true
+              },
+              {
+                "text": "It",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Today",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 1280,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Give",
+                "visibleInDocument": true
+              },
+              {
+                "text": "All",
+                "visibleInDocument": true
+              },
+              {
+                "text": "You can",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 1280,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Life",
+                "visibleInDocument": true
+              },
+              {
+                "text": "In",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Motion",
+                "visibleInDocument": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "viewport": "360x800",
+      "expected": {
+        "panelCount": 5,
+        "panelsDisplay": "block",
+        "horizontalOverflow": false,
+        "firstPanelOpenAfterClick": false,
+        "pageErrors": 0,
+        "consoleErrors": 0
+      },
+      "actual": {
+        "panelCount": 5,
+        "panelsDisplay": "block",
+        "horizontalOverflow": false,
+        "firstPanelOpenAfterClick": false,
+        "pageErrors": 0,
+        "consoleErrors": 0
+      },
+      "initial": {
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "horizontalOverflow": false,
+        "hasNoFlexboxClass": false,
+        "panelsDisplay": "block",
+        "panelsOverflow": "hidden",
+        "fallbackNoticeDisplay": null,
+        "fallbackNoticeText": null,
+        "panelCount": 5,
+        "panels": [
+          {
+            "index": 0,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 360,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Hey",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Let's",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Dance",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 360,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Give",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Take",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Receive",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 360,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Experience",
+                "visibleInDocument": true
+              },
+              {
+                "text": "It",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Today",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 360,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Give",
+                "visibleInDocument": true
+              },
+              {
+                "text": "All",
+                "visibleInDocument": true
+              },
+              {
+                "text": "You can",
+                "visibleInDocument": true
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "hasOpen": false,
+            "hasOpenActive": false,
+            "display": "block",
+            "flexGrow": "0",
+            "fontSize": "20px",
+            "transitionDuration": "0.7s, 0.7s, 0.2s",
+            "width": 360,
+            "height": 254,
+            "firstChildTransform": "none",
+            "lastChildTransform": "none",
+            "paragraphs": [
+              {
+                "text": "Life",
+                "visibleInDocument": true
+              },
+              {
+                "text": "In",
+                "visibleInDocument": true
+              },
+              {
+                "text": "Motion",
+                "visibleInDocument": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "changedFinished": {
+    "supportedFlexbox": [
+      {
+        "viewport": "1280x800",
+        "expected": {
+          "hasNoFlexboxClass": false,
+          "panelsDisplay": "flex",
+          "panelDisplay": "flex",
+          "fallbackNoticeDisplay": "none",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveAfterTransition": true,
+          "openFlexGrow": "5",
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "transitionEndFiredWithFlex": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "actual": {
+          "hasNoFlexboxClass": false,
+          "panelsDisplay": "flex",
+          "panelDisplay": "flex",
+          "fallbackNoticeDisplay": "none",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveAfterTransition": true,
+          "openFlexGrow": "5",
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "transitionEndFiredWithFlex": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "transitionEndProps": [
+          "flex-grow",
+          "font-size",
+          "transform",
+          "transform"
+        ]
+      },
+      {
+        "viewport": "360x800",
+        "expected": {
+          "hasNoFlexboxClass": false,
+          "panelsDisplay": "flex",
+          "panelDisplay": "flex",
+          "fallbackNoticeDisplay": "none",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveAfterTransition": true,
+          "openFlexGrow": "5",
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "transitionEndFiredWithFlex": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "actual": {
+          "hasNoFlexboxClass": false,
+          "panelsDisplay": "flex",
+          "panelDisplay": "flex",
+          "fallbackNoticeDisplay": "none",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveAfterTransition": true,
+          "openFlexGrow": "5",
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "transitionEndFiredWithFlex": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "transitionEndProps": [
+          "flex-grow",
+          "font-size",
+          "transform",
+          "transform"
+        ]
+      }
+    ],
+    "unsupportedFlexbox": [
+      {
+        "viewport": "1280x800",
+        "expected": {
+          "hasNoFlexboxClass": true,
+          "panelsDisplay": "block",
+          "panelDisplay": "block",
+          "fallbackNoticeDisplay": "block",
+          "fallbackNoticeText": "Flexbox is not supported in this browser; showing stacked panel fallback.",
+          "horizontalOverflow": false,
+          "firstChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralInitial": true,
+          "allParagraphsReadable": true,
+          "openClassAfterClick": true,
+          "openActiveAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralOpen": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "firstChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralClosed": true,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "actual": {
+          "hasNoFlexboxClass": true,
+          "panelsDisplay": "block",
+          "panelDisplay": "block",
+          "fallbackNoticeDisplay": "block",
+          "fallbackNoticeText": "Flexbox is not supported in this browser; showing stacked panel fallback.",
+          "horizontalOverflow": false,
+          "firstChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralInitial": true,
+          "allParagraphsReadable": true,
+          "openClassAfterClick": true,
+          "openActiveAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralOpen": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "firstChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralClosed": true,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "fallbackNoticeText": "Flexbox is not supported in this browser; showing stacked panel fallback."
+      },
+      {
+        "viewport": "360x800",
+        "expected": {
+          "hasNoFlexboxClass": true,
+          "panelsDisplay": "block",
+          "panelDisplay": "block",
+          "fallbackNoticeDisplay": "block",
+          "fallbackNoticeText": "Flexbox is not supported in this browser; showing stacked panel fallback.",
+          "horizontalOverflow": false,
+          "firstChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralInitial": true,
+          "allParagraphsReadable": true,
+          "openClassAfterClick": true,
+          "openActiveAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralOpen": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "firstChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralClosed": true,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "actual": {
+          "hasNoFlexboxClass": true,
+          "panelsDisplay": "block",
+          "panelDisplay": "block",
+          "fallbackNoticeDisplay": "block",
+          "fallbackNoticeText": "Flexbox is not supported in this browser; showing stacked panel fallback.",
+          "horizontalOverflow": false,
+          "firstChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformInitial": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralInitial": true,
+          "allParagraphsReadable": true,
+          "openClassAfterClick": true,
+          "openActiveAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralOpen": true,
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "firstChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformClosed": "matrix(1, 0, 0, 1, 0, 0)",
+          "allPanelsNeutralClosed": true,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "fallbackNoticeText": "Flexbox is not supported in this browser; showing stacked panel fallback."
+      }
+    ],
+    "reducedMotion": [
+      {
+        "viewport": "1280x800",
+        "expected": {
+          "panelsDisplay": "flex",
+          "transitionDuration": "0s",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveImmediateAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "actual": {
+          "panelsDisplay": "flex",
+          "transitionDuration": "0s",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveImmediateAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        }
+      },
+      {
+        "viewport": "360x800",
+        "expected": {
+          "panelsDisplay": "flex",
+          "transitionDuration": "0s",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveImmediateAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        },
+        "actual": {
+          "panelsDisplay": "flex",
+          "transitionDuration": "0s",
+          "horizontalOverflow": false,
+          "openClassAfterClick": true,
+          "openActiveImmediateAfterClick": true,
+          "firstChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "lastChildTransformOpen": "matrix(1, 0, 0, 1, 0, 0)",
+          "openClassAfterSecondClick": false,
+          "openActiveAfterSecondClick": false,
+          "pageErrors": 0,
+          "consoleErrors": 0
+        }
+      }
+    ]
+  }
+}

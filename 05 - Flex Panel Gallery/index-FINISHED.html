@@ -27,7 +27,16 @@
     .panels {
       min-height: 100vh;
       overflow: hidden;
-      display: flex;
+    }
+
+    .fallback-notice {
+      display: none;
+      margin: 0;
+      padding: 12px 16px;
+      background: #222;
+      color: #ffc600;
+      text-align: center;
+      font-size: 16px;
     }
 
     .panel {
@@ -45,10 +54,6 @@
       font-size: 20px;
       background-size: cover;
       background-position: center;
-      flex: 1;
-      justify-content: center;
-      display: flex;
-      flex-direction: column;
     }
 
     .panel1 { background-image: url(https://images.unsplash.com/photo-1443891238287-325a8fddd0f7?w=1500&h=1500); }
@@ -62,10 +67,6 @@
       margin: 0;
       width: 100%;
       transition: transform 0.5s;
-      flex: 1 0 auto;
-      display: flex;
-      justify-content: center;
-      align-items: center;
     }
 
     .panel > *:first-child { transform: translateY(-100%); }
@@ -85,8 +86,88 @@
     }
 
     .panel.open {
-      flex: 5;
       font-size: 40px;
+    }
+
+    @supports (display: flex) {
+      .panels {
+        display: flex;
+      }
+
+      .panel {
+        flex: 1;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .panel > * {
+        flex: 1 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .panel.open {
+        flex: 5;
+      }
+    }
+
+    @supports not (display: flex) {
+      .fallback-notice {
+        display: block;
+      }
+
+      .panels {
+        display: block;
+        overflow: visible;
+      }
+
+      .panel {
+        display: block;
+        width: 100%;
+        padding: 24px 16px;
+      }
+
+      .panel > *:first-child,
+      .panel > *:last-child {
+        transform: translateY(0);
+      }
+    }
+
+    html.no-flexbox .fallback-notice {
+      display: block;
+    }
+
+    html.no-flexbox .panels {
+      display: block;
+      overflow: visible;
+    }
+
+    html.no-flexbox .panel {
+      display: block;
+      flex: none;
+      width: 100%;
+      padding: 24px 16px;
+    }
+
+    html.no-flexbox .panel > * {
+      display: block;
+      flex: none;
+    }
+
+    html.no-flexbox .panel > *:first-child,
+    html.no-flexbox .panel > *:last-child,
+    html.no-flexbox .panel.open-active > *:first-child,
+    html.no-flexbox .panel.open-active > *:last-child {
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .panel,
+      .panel > * {
+        transition: none;
+      }
     }
 
     @media only screen and (max-width: 600px) {
@@ -97,6 +178,7 @@
   </style>
 
 
+  <p class="fallback-notice">Flexbox is not supported in this browser; showing stacked panel fallback.</p>
   <div class="panels">
     <div class="panel panel1">
       <p>Hey</p>
@@ -127,14 +209,26 @@
 
   <script>
     const panels = document.querySelectorAll('.panel');
+    const supportsFlexbox = Boolean(
+      window.CSS && typeof window.CSS.supports === 'function' && window.CSS.supports('display', 'flex')
+    );
+    const reducedMotionQuery = window.matchMedia
+      ? window.matchMedia('(prefers-reduced-motion: reduce)')
+      : null;
+
+    if (!supportsFlexbox) {
+      document.documentElement.classList.add('no-flexbox');
+    }
 
     function toggleOpen() {
-      console.log('Hello');
-      this.classList.toggle('open');
+      const isOpen = this.classList.toggle('open');
+      const prefersReducedMotion = Boolean(reducedMotionQuery && reducedMotionQuery.matches);
+      if (prefersReducedMotion || !supportsFlexbox) {
+        this.classList.toggle('open-active', isOpen);
+      }
     }
 
     function toggleActive(e) {
-      console.log(e.propertyName);
       if (e.propertyName.includes('flex')) {
         this.classList.toggle('open-active');
       }
