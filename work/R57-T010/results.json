@@ -1,0 +1,66 @@
+{
+  "task": "R57-T010",
+  "timestamp": "2026-12-14T18:08:12.114Z",
+  "environment": {
+    "node": "v26.14.0",
+    "npm": "11.21.3",
+    "playwright": "1.65.2",
+    "chromium": "159.0.8154.6"
+  },
+  "targetUrl": "http://127.0.0.1:56974/20%20-%20Speech%20Detection/index-START.html",
+  "serverReadiness": {
+    "url": "http://127.0.0.1:56974/20%20-%20Speech%20Detection/index-START.html",
+    "statusCode": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bodyBytes": 1165
+  },
+  "correctFixture": {
+    "passed": true,
+    "pageErrors": [],
+    "consoleErrors": [],
+    "details": {
+      "title": "Speech Detection",
+      "recognitionResult": {
+        "aliasMatches": true,
+        "startCount": 1,
+        "interimText": "hello speech",
+        "paragraphsAfterFinal": [
+          "hello speech detection",
+          ""
+        ],
+        "endEvents": 1
+      },
+      "editableBefore": {
+        "exists": true,
+        "hasAttr": true,
+        "isContentEditable": true
+      },
+      "typingResult": {
+        "textContent": "Speech detection regression check",
+        "inputCount": 33
+      },
+      "styles": {
+        "bodyBackgroundColor": "rgb(255, 198, 0)",
+        "bodyFontSize": "20px",
+        "wordsMaxWidth": "500px",
+        "wordsLineHeight": "30px",
+        "wordsPadding": "10px 20px 10px 50px",
+        "wordsPosition": "relative",
+        "wordsBackgroundSize": "100% 30px",
+        "beforeContent": "\"\"",
+        "beforeLeft": "30px",
+        "beforeWidth": "4px",
+        "beforeBorderRightColor": "rgb(239, 228, 228)"
+      }
+    }
+  },
+  "mutationFixture": {
+    "mutation": "Changed .words CSS rule from line-height: 3rem; to line-height: 1.5rem;",
+    "detected": true,
+    "failureName": "AssertionError",
+    "failureMessage": ".words line-height must be 3rem (30px)\n\n'15px' !== '30px'\n",
+    "pageErrors": [],
+    "consoleErrors": []
+  },
+  "passed": true
+}
